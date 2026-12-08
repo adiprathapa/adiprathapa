@@ -1,24 +1,30 @@
 # Hi, I'm Adi
 
-CS @ Cornell · Data Science Intern @ MITRE
+CS @ Cornell · Prev. Data Science Intern @ MITRE · Seeking SWE & AI/ML Co-ops / Internships
 
-I build ML systems end to end, graph neural networks, LLM powered backends, and the infra for them.
+[Portfolio](https://www.adiprathapa.space) · [LinkedIn](https://www.linkedin.com/in/adi-prathapa) · [Email](mailto:aprathapa01@gmail.com)
+
+I build ML systems end to end: graph neural networks, agent evaluations, LLM powered backends, and the infra for them.
 
 ## Things I've built
 
-- **[Tauron](https://github.com/adiprathapa/Tauron)** - GNN early-warning system for dairy herd disease. GRU + GraphSAGE over a herd contact graph predicts mastitis, BRD, and lameness 48 hours ahead; gradient-based explanations run 40× faster than GNNExplainer. Built at the Cornell Digital Ag Hackathon.
+- **[AE-Bench](https://github.com/cx18121/ae-bench)** - Multi-stage sales agent benchmark testing state continuity under irreversible commitments across 3 to 8 stages per enterprise deal; evaluated 13 models across 3 context modes with code checks and an LLM judge matching hand labels on 62/62 calibration cases.
+*Python · Harbor · Modal · Docker · Vercel*
+- **[Hexmend](https://github.com/adiprathapa/hexmend)** - Deterministic WebMCP agent evaluation gym disguised as a graph-native spell game: 7 WebMCP tools, 96 generated tasks, and a 23-point rubric scoring causal diagnosis and constraint-preserving repairs. [Live app](https://hexmend.hex-machina.workers.dev).
+*TypeScript · React · WebMCP · Cloudflare Workers*
+- **[Helicity](https://github.com/AI-HackathonNYC/helicity)** - Liquidity stress scoring engine over a NetworkX knowledge graph linking stablecoins, banks, and jurisdictions, with a multi-model LLM jury for causal narratives and IPFS-pinned audit snapshots. [Live demo](https://helicity-theta.vercel.app).
+*FastAPI · React · NetworkX · MCP · IPFS*
+- **[MacroPlace](https://github.com/adiprathapa/macro-place-challenge-2026/tree/main/submissions/gnn_placer)** - Hybrid GNN + ePlace-style FFT electrostatic macro placer for the Partcl x HRT chip design challenge; evaluated on 17 IBM benchmarks with zero overlaps.
+*PyTorch · GNN · NumPy · Python*
+- **[Tauron](https://github.com/adiprathapa/Tauron)** - GNN early-warning system for dairy herd disease (GRU + GraphSAGE over a herd contact graph) predicting mastitis, BRD, and lameness 48 hours ahead; gradient-based explanations run 40× faster than GNNExplainer. [Live site](https://adiprathapa.github.io/Tauron/).
 *PyTorch Geometric · FastAPI · React · D3.js*
-- **[Helicity](https://github.com/AI-HackathonNYC/helicity)** - liquidity stress scoring engine over a NetworkX knowledge graph linking stablecoins, banks, and jurisdictions, with a multi-model LLM jury for causal narratives and IPFS-pinned score snapshots for verifiable audit trails.
-*FastAPI · React · NetworkX · MCP*
-- **[ZAM](https://github.com/adiprathapa/ZAM)** - AI-powered market sizing tool that generates TAM/SAM/SOM scenarios for startup founders. [Live app](https://zam-nu.vercel.app).
-*React · Express · MongoDB · Groq*
 
 ## Open source
 
-- **Kubeflow** - [merged PRs](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3Aadiprathapa) validating reserved MPI environment variables in TrainingRuntime, plus a Kubeflow SDK fix for the in-cluster Spark Connect URL
-- **Jenkins** - [merged PRs](https://github.com/jenkinsci/plugin-installation-manager-tool/pulls?q=is%3Apr+author%3Aadiprathapa) adding a CLI flag for configuring the update center download URL; re-enabled a JUnit test broken since Java 17
-- **openZIM** - [contributions](https://github.com/openzim/freecodecamp/pulls?q=is%3Apr+author%3Aadiprathapa) to the FreeCodeCamp-to-ZIM scraper for offline learning
-- **CCExtractor** - [test suites](https://github.com/CCExtractor/ccsync/pulls?q=is%3Apr+author%3Aadiprathapa) hardening the ccsync Tasks page UI, covering Reports Toggle behavior and selection state in the multi select utilities
+- **Kubeflow** - [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aadiprathapa+org%3Akubeflow&type=pullrequests) validating reserved MPI environment variables in `TrainingRuntime` and fixing the in-cluster Spark Connect URL in the Python SDK
+- **Jenkins** - [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aadiprathapa+org%3Ajenkinsci&type=pullrequests) adding a CLI flag for configuring the update center download URL and adding unit tests for the AI chatbot plugin
+- **openZIM** - [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aadiprathapa+org%3Aopenzim&type=pullrequests) shipping system-wide dark mode, translation handling, and internationalized dialogs in the freeCodeCamp-to-ZIM offliner
+- **CCExtractor** - [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aadiprathapa+org%3ACCExtractor&type=pullrequests) adding UI test suites hardening the `ccsync` Tasks page and multi-select utilities
 
 <p align="center">
   <picture>
@@ -29,10 +35,6 @@ I build ML systems end to end, graph neural networks, LLM powered backends, and 
 
 ---
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0671A4?logoColor=white)](https://www.adiprathapa.space) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=red)](https://www.linkedin.com/in/adi-prathapa) [![email](https://img.shields.io/badge/Email-0671A4?logo=gmail&logoColor=white)](mailto:aprathapa01@gmail.com) ![Profile Views](https://komarev.com/ghpvc/?username=adiprathapa&color=0671A4&style=flat-square&label=Profile+Views)
-
-*Feel free to reach out for collaborations or just to say hi!*
-
-</div>
+<p align="center">
+  <em>Feel free to reach out for collaborations, internships/co-ops, or just to say hi.</em>
+</p>
